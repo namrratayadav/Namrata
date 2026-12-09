@@ -18,7 +18,7 @@ My GitHub portfolio showcases simulated GRC projects and independent practical e
 | Project | What it demonstrates |
 |---|---|
 | https://github.com/namrratayadav/ISO27001 | ISMS documentation, Statement of Applicability, risk assessment, risk treatment and control testing |
-| NIST CSF Asset Inventory | Asset identification, classification, business criticality and risk identification |
+| https://github.com/namrratayadav/NIST-CSF | Asset identification, classification, business criticality and risk identification |
 | IT Control Testing | Control objectives, evidence review, test procedures and findings |
 
 **Explore my projects:** [GRC-Portfolio](https://github.com/namrratayadav/GRC-Portfolio)
