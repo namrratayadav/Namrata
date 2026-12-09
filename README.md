@@ -1,4 +1,4 @@
-#namrratayadav
+
 # Hi, I'm Namrata Yadav 👋
 
 ### Governance, Risk & Compliance | Information Security | IT Audit
