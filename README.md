@@ -9,10 +9,20 @@ I focus on information security governance, risk assessment, security controls, 
 
 I enjoy translating security requirements into practical GRC documentation, structured assessments, risk registers and evidence-based control reviews.
 
-**Portfolio:** [GRC Projects](https://github.com/namrratayadav/GRC-Portfolio)  
 **Location:** India | Open to  Remote opportunities 
 
----
+## Practical GRC Projects
+
+My GitHub portfolio showcases simulated GRC projects and independent practical exercises.
+
+| Project | What it demonstrates |
+|---|---|
+| ISO 27001 ISMS | ISMS documentation, Statement of Applicability, risk assessment, risk treatment and control testing |
+| NIST CSF Asset Inventory | Asset identification, classification, business criticality and risk identification |
+| IT Control Testing | Control objectives, evidence review, test procedures and findings |
+
+**Explore my projects:** [GRC-Portfolio](https://github.com/namrratayadav/GRC-Portfolio)
+
 
 ## About Me
 
@@ -55,17 +65,6 @@ I am particularly interested in roles where I can combine analytical thinking, d
 
 ---
 
-## Practical GRC Projects
-
-My GitHub portfolio showcases simulated GRC projects and independent practical exercises.
-
-| Project | What it demonstrates |
-|---|---|
-| ISO 27001 ISMS | ISMS documentation, Statement of Applicability, risk assessment, risk treatment and control testing |
-| NIST CSF Asset Inventory | Asset identification, classification, business criticality and risk identification |
-| IT Control Testing | Control objectives, evidence review, test procedures and findings |
-
-**Explore my projects:** [GRC-Portfolio](https://github.com/namrratayadav/GRC-Portfolio)
 
 ---
 
